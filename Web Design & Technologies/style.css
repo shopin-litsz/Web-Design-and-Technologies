@@ -1,0 +1,110 @@
+*, *::before, *::after {
+  box-sizing: border-box; }
+
+  :root {
+    font-size: 35px;
+    margin: .5rem;
+  }
+
+header{
+    background-color: rgb(113, 175, 151);
+    border-radius: .5rem;
+}
+
+h1 {
+  margin: .5rem;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-left: 1rem;
+  margin-right: 4rem;
+}
+
+nav{
+  list-style: none;
+  margin: .5rem;
+  padding-left: 5rem;
+}
+
+img {
+  margin: 15px;
+  border-radius: 5px;
+    width: auto;
+    height: 300px;
+}
+
+.container {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.one .two .three .four .five .six .seven{
+  width:20%
+}
+
+@media(min-width 800px) {
+  .one{
+    width: 50%;
+  }
+  .two {
+    width: 50%;
+  }
+  .three{
+    width: 20%;
+  }
+  .four {
+    width: 20%;
+  }
+  .five {
+    width: 20%;
+  }
+  .six{
+    width: 20%;
+  }
+  .seven {
+    width: 20%;
+  }
+}
+
+@media(min-width 600px) {
+  .one{
+    width: 100%;
+  }
+  .two {
+    width: 100%;
+  }
+  .three{
+    width: 100%;
+  }
+  .four {
+    width: 100%;
+  }
+  .five {
+    width: 100%;
+  }
+  .six{
+    width: 100%;
+  }
+  .seven {
+    width: 100%;
+  }
+}
+
+.header-container {
+   display: flex;
+  flex-flow: row wrap;
+}
+
+.logo .link {
+  width: 50%;
+}
+
+@media(min-width 600px) {
+  .logo{
+    width: 100%
+  }
+  .link {
+    width: 100%;
+  }
+}
