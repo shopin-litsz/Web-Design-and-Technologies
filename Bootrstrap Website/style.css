@@ -1,4 +1,19 @@
 
+.navbar {
+    background-color: rgb(42, 152, 121);
+}
+
+.text {
+    color: rgb(42, 152, 121);
+}
+body {
+  font: 1rem/1.5 var(--bs-font-sans-serif);
+}
+
+.nav {
+    color: white;
+}
+
 body::before {
    display:block;
    content:'';
